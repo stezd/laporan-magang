@@ -2,7 +2,7 @@
 
 # Template LaTeX Laporan Individu Kegiatan Magang (SSMI IPB)
 
-Templat LaTeX resmi untuk **Laporan Individu Kegiatan Magang** Sekolah Sains Data, Matematika, dan Informatika (SSMI), Institut Pertanian Bogor. Format tata letak, tipografi, tabel, gambar, dan kepustakaan mengikuti templat `Template Laporan Magang SSMI 2026` serta **Pedoman Penyajian Tugas Akhir (PPTA) IPB Edisi ke-5 (2025/2026)**.
+Templat LaTeX tidak resmi (*unofficial*) untuk **Laporan Individu Kegiatan Magang** Sekolah Sains Data, Matematika, dan Informatika (SSMI), Institut Pertanian Bogor. Templat ini diadaptasi dari templat Word `Template Laporan Magang SSMI 2026` serta **Pedoman Penyajian Tugas Akhir (PPTA) IPB Edisi ke-5 (2025/2026)**.
 
 ## Struktur Berkas
 
