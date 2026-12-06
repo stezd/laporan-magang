@@ -79,3 +79,8 @@ Hasil kompilasi tersimpan sebagai `main.pdf` dan `dist/Laporan_Magang_<Prodi>_<N
 | Nomor halaman | Sampul tanpa nomor; Bagian awal Romawi kecil (`i, ii, iii, ...`) tengah bawah; Bagian utama dan akhir Arab (`1, 2, 3, ...`) tengah bawah |
 | Tabel & Gambar | Penomoran Arab berurutan seluruh laporan; judul tabel di atas rata kiri tanpa titik akhir; judul gambar di bawah rata tengah; tabel hanya memakai garis mendatar (`booktabs`) |
 | Kepustakaan | Harvard (nama-tahun) gaya CSE edisi ke-9 (2024), urut abjad, `dan` untuk 2 penulis, *et al.* untuk >2 penulis di teks dan >5 penulis di daftar pustaka |
+
+## Kredit dan Atribusi
+
+- Struktur proyek, konfigurasi style, aturan pemenggalan bahasa Indonesia, dan skrip build pada templat ini diadaptasi dari [raihanpka/ipb-thesis-latex](https://github.com/raihanpka/ipb-thesis-latex) karya **Raihan Putra Kirana** ([@raihanpka](https://github.com/raihanpka)) beserta para kontributornya (berlisensi MIT).
+- Templat Word acuan (`Template Laporan Magang SSMI 2026`) dan **Pedoman Penyajian Tugas Akhir (PPTA) IPB** merupakan milik **IPB University**. Templat LaTeX ini dibuat secara mandiri, tidak resmi (*unofficial*), dan tidak terafiliasi dengan IPB University.
