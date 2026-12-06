@@ -1,0 +1,24 @@
+% =============================================================================
+% Daftar Pustaka -- Gaya CSE Edisi ke-9 (Harvard Nama-Tahun) PPTA IPB 2025/2026
+% =============================================================================
+
+\chapter*{DAFTAR PUSTAKA}
+\addcontentsline{toc}{chapter}{DAFTAR PUSTAKA}
+
+\panduan{Cantumkan hanya sumber yang benar-benar dirujuk di dalam laporan,
+termasuk sumber yang digunakan pada tabel dan gambar. Gunakan sistem Harvard
+(nama-tahun) dengan gaya CSE edisi ke-9 (2024) sesuai Pedoman Penyajian
+Tugas Akhir IPB. Susun daftar pustaka menurut abjad nama keluarga/nama akhir
+penulis pertama. Pastikan setiap kutipan dalam teks memiliki entri yang
+sesuai dalam daftar pustaka, dan sebaliknya.\\[4pt]
+Format artikel: [Nama keluarga] [Inisial]. [Tahun]. [Judul artikel].
+\textit{[Singkatan nama jurnal]}. [Volume]([Nomor]):[Halaman]. doi:[DOI].\\
+Format buku: [Nama keluarga] [Inisial]. [Tahun]. \textit{[Judul buku]}.
+[Edisi, jika ada]. [Penerbit].}
+
+% Saat \TampilkanPanduan bernilai true, semua contoh entri di
+% refs/daftar-pustaka.bib ikut ditampilkan sebagai acuan format CSE-9.
+% Saat false, hanya sumber yang benar-benar disitasi yang tercetak.
+\catatanpanduan{\nocite{*}}
+
+\printbibliography[heading=none]

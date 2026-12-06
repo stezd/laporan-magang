@@ -1,0 +1,36 @@
+# Build outputs
+/build/
+/dist/
+/main.pdf
+
+# Core LaTeX auxiliary files
+*.aux
+*.dvi
+*.fdb_latexmk
+*.fls
+*.loa
+*.lof
+*.log
+*.lot
+*.out
+*.pdfsync
+*.synctex
+*.synctex.gz
+*.toc
+*.xdv
+
+# BibLaTeX / Biber auxiliary files
+*.bbl
+*.bbl-SAVE-ERROR
+*.bcf
+*.bcf-SAVE-ERROR
+*.blg
+*-blx.aux
+*-blx.bib
+*.run.xml
+
+# ChkTeX / editor temps
+*.bak
+*.swp
+*~
+.DS_Store

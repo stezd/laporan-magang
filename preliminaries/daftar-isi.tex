@@ -1,0 +1,50 @@
+% =============================================================================
+% Daftar Isi, Daftar Tabel, Daftar Gambar, dan Daftar Lampiran
+% Mengacu pada Template Laporan Magang SSMI IPB 2026 & PPTA IPB 2025/2026.
+% Daftar Tabel/Gambar/Lampiran hanya ditampilkan bila jumlahnya lebih dari 1.
+% =============================================================================
+
+\renewcommand{\contentsname}{DAFTAR ISI}
+\tableofcontents
+
+\newtoggle{cetakDaftarIlustrasi}
+\togglefalse{cetakDaftarIlustrasi}
+
+\ifdefstring{\SelaluTampilkanDaftarIlustrasi}{true}{%
+  \toggletrue{cetakDaftarIlustrasi}%
+}{%
+  \iftotaltables\ifnum\totaltables>1\relax\toggletrue{cetakDaftarIlustrasi}\fi\fi
+  \iftotalfigures\ifnum\totalfigures>1\relax\toggletrue{cetakDaftarIlustrasi}\fi\fi
+  \iftotallampirans\ifnum\totallampirans>1\relax\toggletrue{cetakDaftarIlustrasi}\fi\fi
+}
+
+\iftoggle{cetakDaftarIlustrasi}{%
+  \clearpage
+  \ifdefstring{\SelaluTampilkanDaftarIlustrasi}{true}{%
+    \addcontentsline{toc}{chapter}{DAFTAR TABEL}%
+    \ipblistoftables
+    \addcontentsline{toc}{chapter}{DAFTAR GAMBAR}%
+    \ipblistoffigures
+    \addcontentsline{toc}{chapter}{DAFTAR LAMPIRAN}%
+    \ipblistofappendices
+  }{%
+    \iftotaltables
+      \ifnum\totaltables>1\relax
+        \addcontentsline{toc}{chapter}{DAFTAR TABEL}%
+        \ipblistoftables
+      \fi
+    \fi
+    \iftotalfigures
+      \ifnum\totalfigures>1\relax
+        \addcontentsline{toc}{chapter}{DAFTAR GAMBAR}%
+        \ipblistoffigures
+      \fi
+    \fi
+    \iftotallampirans
+      \ifnum\totallampirans>1\relax
+        \addcontentsline{toc}{chapter}{DAFTAR LAMPIRAN}%
+        \ipblistofappendices
+      \fi
+    \fi
+  }%
+}{}

@@ -1,0 +1,79 @@
+% =============================================================================
+% main.tex -- Entry point Template Laporan Individu Kegiatan Magang SSMI IPB
+%
+% Mengacu pada Template Laporan Magang SSMI 2026 dan Pedoman Penyajian
+% Tugas Akhir (PPTA) IPB Edisi ke-5 (2025/2026).
+%
+% Kompilasi disarankan menggunakan LuaLaTeX + Biber (lihat Makefile / make.bat).
+% =============================================================================
+
+\documentclass[12pt,a4paper,oneside,openany]{book}
+
+% Style utama (margin, font, heading, caption, daftar, bibliografi CSE-9)
+\usepackage{config/ipb-magang}
+
+% Informasi mahasiswa, mitra, pembimbing, dan opsi templat
+\input{config/information}
+
+% Aturan pemenggalan kata Bahasa Indonesia
+\input{config/hyphenation-id}
+
+% Database referensi untuk biblatex + biber
+\addbibresource{refs/daftar-pustaka.bib}
+
+% Metadata PDF
+\title{\JudulLaporan}
+\author{\NamaMahasiswa}
+\date{\Tahun}
+
+\begin{document}
+
+\hypersetup{
+  pdfauthor={\NamaMahasiswa},
+  pdftitle={\JudulLaporan},
+  pdfsubject={Laporan Individu Kegiatan Magang SSMI IPB University},
+  pdfkeywords={IPB, SSMI, magang, laporan magang, PPTA IPB}
+}
+
+% -----------------------------------------------------------------------------
+% 1. HALAMAN JUDUL / SAMPUL
+%    Margin 3 cm semua sisi, tanpa nomor halaman.
+% -----------------------------------------------------------------------------
+\input{preliminaries/cover}
+
+% -----------------------------------------------------------------------------
+% 2. BAGIAN AWAL (PRELIMINARIES)
+%    Margin 4-3-3-3 cm, nomor halaman Romawi kecil (i, ii, iii, ...) di tengah bawah.
+% -----------------------------------------------------------------------------
+\frontmatter
+\pagestyle{magang}
+
+\input{preliminaries/lembar-pengesahan}
+\clearpage
+\input{preliminaries/prakata}
+\clearpage
+\input{preliminaries/daftar-isi}
+
+% -----------------------------------------------------------------------------
+% 3. BAGIAN UTAMA (BAB I s.d. BAB IV)
+%    Margin 4-3-3-3 cm, nomor halaman Arab dimulai dari 1 di tengah bawah.
+% -----------------------------------------------------------------------------
+\mainmatter
+\pagestyle{magang}
+
+\input{chapters/bab-1}        % I    GAMBARAN UMUM MITRA MAGANG
+\input{chapters/bab-2}        % II   PELAKSANAAN KEGIATAN MAGANG
+\input{chapters/bab-3}        % III  [JUDUL STUDI KASUS]
+\input{chapters/bab-4}        % IV   PENUTUP
+
+% -----------------------------------------------------------------------------
+% 4. BAGIAN AKHIR (DAFTAR PUSTAKA & LAMPIRAN)
+%    Nomor halaman Arab melanjutkan bagian utama.
+% -----------------------------------------------------------------------------
+\backmatter
+\pagestyle{magang}
+
+\input{backmatter/daftar-pustaka}
+\input{backmatter/lampiran}
+
+\end{document}

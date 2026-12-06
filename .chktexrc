@@ -1,0 +1,13 @@
+# Konfigurasi ChkTeX untuk templat Laporan Magang SSMI IPB.
+# Menonaktifkan peringatan yang sering bentrok dengan tata bahasa Indonesia
+# atau pemformatan makro LaTeX.
+
+CmdLine
+{
+  -n1
+  -n8
+  -n13
+  -n18
+  -n24
+  -n36
+}

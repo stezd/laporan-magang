@@ -1,0 +1,56 @@
+% =============================================================================
+% information.tex
+%
+% Satu sumber kebenaran untuk identitas mahasiswa, mitra magang, pembimbing,
+% judul studi kasus, dan saklar tampilan templat laporan magang SSMI IPB.
+% =============================================================================
+
+% --- Saklar Tampilan Templat -------------------------------------------------
+% Ubah ke false sebelum mengumpulkan naskah final agar seluruh teks panduan
+% abu-abu dan contoh daftar pustaka yang belum disitasi tidak dicetak.
+\newcommand{\TampilkanPanduan}{true}
+
+% Ubah ke true bila ingin menampilkan Daftar Tabel/Gambar/Lampiran walaupun
+% jumlah item masih <= 1 (bawaan PPTA hanya mencetak jika jumlah > 1).
+\newcommand{\SelaluTampilkanDaftarIlustrasi}{false}
+
+% --- Data Laporan & Studi Kasus ----------------------------------------------
+% Usahakan judul maksimum 3 baris dan 15 kata (tidak termasuk kata depan/sambung).
+\newcommand{\JudulLaporan}{%
+  [Judul Studi Kasus Magang Maksimum Tiga Baris, Lima Belas Kata Tidak Termasuk Kata Depan dan Kata Sambung]%
+}
+
+% Bawaan menggunakan judul yang sama untuk Bab III. Ubah jika diperlukan judul
+% Bab III yang lebih ringkas atau berbeda.
+\newcommand{\JudulStudiKasus}{[Judul Studi Kasus]}
+
+% --- Data Mitra Magang -------------------------------------------------------
+\newcommand{\NamaMitra}{[Nama Mitra Magang]}
+\newcommand{\KotaProvinsiMitra}{[Kota, Provinsi]}
+
+% --- Data Mahasiswa & Program Studi ------------------------------------------
+\newcommand{\NamaMahasiswa}{[Nama Lengkap Mahasiswa]}
+\newcommand{\NIM}{[NIM]}
+\newcommand{\ProgramStudi}{[Nama Program Studi]}
+% Singkatan prodi tanpa spasi/tanda kurung untuk penamaan otomatis berkas PDF.
+\newcommand{\ProgramStudiSingkat}{SSMI}
+\newcommand{\Fakultas}{Sekolah Sains Data, Matematika, dan Informatika}
+\newcommand{\Universitas}{Institut Pertanian Bogor}
+\newcommand{\KotaUniversitas}{Bogor}
+\newcommand{\Tahun}{2026}
+
+% --- Periode & Tanggal Pelaksanaan -------------------------------------------
+\newcommand{\TanggalMulaiMagang}{[Tanggal mulai]}
+\newcommand{\TanggalSelesaiMagang}{[Tanggal selesai]}
+\newcommand{\BulanTahunLaporan}{[Bulan Tahun]}
+
+% --- Data Pembimbing & Pengesahan --------------------------------------------
+\newcommand{\NamaMentor}{[Nama lengkap dan gelar]}
+\newcommand{\JabatanMentor}{[Jabatan]}
+\newcommand{\NamaDosenPembimbing}{[Nama lengkap dan gelar]}
+\newcommand{\NIPDosenPembimbing}{[Nomor Induk Pegawai]}
+\newcommand{\NamaKetuaProdi}{[Nama lengkap dan gelar]}
+\newcommand{\NIPKetuaProdi}{[Nomor Induk Pegawai]}
+
+% --- Tautan Logbook (Lampiran 1) ---------------------------------------------
+\newcommand{\TautanLogbook}{}
