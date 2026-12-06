@@ -82,7 +82,7 @@ Hasil kompilasi tersimpan sebagai `main.pdf` dan `dist/Laporan_Magang_<Prodi>_<N
 
 ## Kredit dan Atribusi
 
-- Struktur proyek, konfigurasi style, aturan pemenggalan bahasa Indonesia, dan skrip build pada templat ini diadaptasi dari [raihanpka/ipb-thesis-latex](https://github.com/raihanpka/ipb-thesis-latex) karya **Raihan Putra Kirana** ([@raihanpka](https://github.com/raihanpka)) beserta para kontributornya (berlisensi MIT).
+- Struktur proyek, konfigurasi style, aturan pemenggalan bahasa Indonesia, dan skrip build pada templat ini diadaptasi dari [raihanpka/ipb-thesis-latex](https://github.com/raihanpka/ipb-thesis-latex) ([@raihanpka](https://github.com/raihanpka)) beserta para kontributornya (berlisensi MIT).
 - Templat Word acuan (`Template Laporan Magang SSMI 2026`) dan **Pedoman Penyajian Tugas Akhir (PPTA) IPB** merupakan milik **IPB University**. Templat LaTeX ini dibuat secara mandiri, tidak resmi (*unofficial*), dan tidak terafiliasi dengan IPB University.
 
 ## Lisensi
